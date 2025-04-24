@@ -37,7 +37,7 @@ BananaWRT is specially designed for:
 ## 🚀 How to Get Started
 
 1. 📥 Download the latest release from the [Releases Page](https://github.com/SuperKali/BananaWRT/releases)
-2. 📖 Follow the [Installation Guide](https://github.com/SuperKali/BananaWRT/blob/main/installation.md) to install BananaWRT
+2. 📖 Follow the [Installation Guide](https://github.com/SuperKali/BananaWRT/wiki/Installation-Guide) to install BananaWRT
 3. ⚙️ Configure your network and modem settings
 4. 🎉 Enjoy your optimized router experience!
 

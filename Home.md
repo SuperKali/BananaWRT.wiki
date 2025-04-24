@@ -12,11 +12,11 @@
 
 ## Quick Links
 
-- [[Installation Guide](https://github.com/SuperKali/BananaWRT/blob/main/installation.md)](https://github.com/SuperKali/BananaWRT/blob/main/installation.md)
-- [[Update Methods](https://github.com/SuperKali/BananaWRT/blob/main/update-methods.md)](https://github.com/SuperKali/BananaWRT/blob/main/update-methods.md)
-- [[Custom Packages](https://github.com/SuperKali/BananaWRT/blob/main/custom-packages.md)](https://github.com/SuperKali/BananaWRT/blob/main/custom-packages.md)
-- [[Troubleshooting](https://github.com/SuperKali/BananaWRT/blob/main/troubleshooting.md)](https://github.com/SuperKali/BananaWRT/blob/main/troubleshooting.md)
-- [[FAQ](https://github.com/SuperKali/BananaWRT/blob/main/faq.md)](https://github.com/SuperKali/BananaWRT/blob/main/faq.md)
+- [Installation Guide](https://github.com/SuperKali/BananaWRT/blob/main/installation.md)
+- [Update Methods](https://github.com/SuperKali/BananaWRT/blob/main/update-methods.md)
+- [Custom Packages](https://github.com/SuperKali/BananaWRT/blob/main/custom-packages.md)
+- [Troubleshooting](https://github.com/SuperKali/BananaWRT/blob/main/troubleshooting.md)
+- [FAQ](https://github.com/SuperKali/BananaWRT/blob/main/faq.md)
 
 ## Key Features
 
@@ -38,8 +38,8 @@ BananaWRT is specially designed for:
 
 ## How to Get Started
 
-1. Download the latest release from the [[Releases Page](https://github.com/SuperKali/BananaWRT/releases)](https://github.com/SuperKali/BananaWRT/releases)
-2. Follow the [[Installation Guide](https://github.com/SuperKali/BananaWRT/blob/main/installation.md)](https://github.com/SuperKali/BananaWRT/blob/main/installation.md) to install BananaWRT
+1. Download the latest release from the [Releases Page](https://github.com/SuperKali/BananaWRT/releases)
+2. Follow the [Installation Guide](https://github.com/SuperKali/BananaWRT/blob/main/installation.md) to install BananaWRT
 3. Configure your network and modem settings
 4. Enjoy your optimized router experience!
 
@@ -57,9 +57,9 @@ banana-update [fota|ota|packages]
 
 ## Community & Support
 
-- [[GitHub Issues](https://github.com/SuperKali/BananaWRT/issues)](https://github.com/SuperKali/BananaWRT/issues): Report bugs
-- [[GitHub Discussions](https://github.com/SuperKali/BananaWRT/discussions)](https://github.com/SuperKali/BananaWRT/discussions): Ask questions
-- [[GitHub Releases](https://github.com/SuperKali/BananaWRT/releases)](https://github.com/SuperKali/BananaWRT/releases): Download firmware
+- [GitHub Issues](https://github.com/SuperKali/BananaWRT/issues): Report bugs
+- [GitHub Discussions](https://github.com/SuperKali/BananaWRT/discussions): Ask questions
+- [GitHub Releases](https://github.com/SuperKali/BananaWRT/releases): Download firmware
 
 ## License
 

@@ -104,10 +104,9 @@ If your device doesn't boot properly:
 After successful installation:
 
 1. 🔑 Set a secure password
-2. 🔄 Update packages: `opkg update && opkg upgrade`
-3. ⚙️ Configure your network settings
-4. 📶 Set up your modem if you have a Fibocom FM350
-5. 🌡️ Configure the fan control for optimal cooling
+2. ⚙️ Configure your network settings
+3. 📶 Set up your modem if you have a Fibocom FM350
+4. 🌡️ Configure the fan control for optimal cooling
 
 ---
 

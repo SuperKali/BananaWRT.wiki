@@ -53,7 +53,9 @@ BananaWRT offers simple update methods:
 banana-update [fota|ota|packages]
 
 # Legacy versions (pre-April 2025)
-/bin/sh /scripts/update-script.sh [fota|ota|packages]
+1. wget https://raw.githubusercontent.com/SuperKali/BananaWRT/refs/heads/main/scripts/update-script.sh
+2. chmod +x update-script.sh
+3. ./update-script.sh [fota|ota|packages]
 ```
 
 ## 👥 Community & Support

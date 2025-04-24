@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://cdn.superkali.me/1113423827479274/bananawrt-logo.png" alt="BananaWRT Logo" width="350px" height="auto">
-  <h2>BananaWRT</h2>
+  <h2>🍌 BananaWRT</h2>
   
   [![Stable](https://img.shields.io/github/actions/workflow/status/SuperKali/BananaWRT/immortalwrt-builder-stable.yml?label=Stable&style=for-the-badge&logo=github)](https://github.com/SuperKali/BananaWRT/actions/workflows/immortalwrt-builder-stable.yml)
   [![Nightly](https://img.shields.io/github/actions/workflow/status/SuperKali/BananaWRT/immortalwrt-builder-nightly.yml?label=Nightly&style=for-the-badge&logo=github)](https://github.com/SuperKali/BananaWRT/actions/workflows/immortalwrt-builder-nightly.yml)
@@ -12,8 +12,8 @@
 
 ## 🔗 Quick Links
 
-- 📚 [Installation Guide](https://github.com/SuperKali/BananaWRT/blob/main/installation.md)
-- 🔄 [Update Methods](https://github.com/SuperKali/BananaWRT/wiki/BananaWRT-Update-Methods)
+- 📚 [Installation Guide](https://github.com/SuperKali/BananaWRT/wiki/Installation-Guide)
+- 🔄 [Update Methods](https://github.com/SuperKali/BananaWRT/wiki/Update-Methods)
 - 📦 [Custom Packages](https://github.com/SuperKali/BananaWRT/blob/main/custom-packages.md)
 - 🛠️ [Troubleshooting](https://github.com/SuperKali/BananaWRT/blob/main/troubleshooting.md)
 - ❓ [FAQ](https://github.com/SuperKali/BananaWRT/blob/main/faq.md)

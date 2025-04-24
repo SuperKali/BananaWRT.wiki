@@ -1,5 +1,3 @@
-# BananaWRT Wiki
-
 <div align="center">
   <img src="https://cdn.superkali.me/1113423827479274/bananawrt-logo.png" alt="BananaWRT Logo" width="350px" height="auto">
   <p>
@@ -13,7 +11,7 @@
 ## Quick Links
 
 - [Installation Guide](https://github.com/SuperKali/BananaWRT/blob/main/installation.md)
-- [Update Methods](https://github.com/SuperKali/BananaWRT/blob/main/update-methods.md)
+- [Update Methods](https://github.com/SuperKali/BananaWRT/wiki/BananaWRT-Update-Methods)
 - [Custom Packages](https://github.com/SuperKali/BananaWRT/blob/main/custom-packages.md)
 - [Troubleshooting](https://github.com/SuperKali/BananaWRT/blob/main/troubleshooting.md)
 - [FAQ](https://github.com/SuperKali/BananaWRT/blob/main/faq.md)

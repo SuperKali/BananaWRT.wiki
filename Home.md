@@ -14,8 +14,6 @@
 
 - 📚 [Installation Guide](https://github.com/SuperKali/BananaWRT/wiki/Installation-Guide)
 - 🔄 [Update Methods](https://github.com/SuperKali/BananaWRT/wiki/Update-Methods)
-- 🛠️ [Troubleshooting](https://github.com/SuperKali/BananaWRT/blob/main/troubleshooting.md)
-- ❓ [FAQ](https://github.com/SuperKali/BananaWRT/blob/main/faq.md)
 
 ## ✨ Key Features
 
